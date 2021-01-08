@@ -25,6 +25,7 @@ The goal of 'Workflow' is to be a complete standalone workflow system, where the
 * 11th. of October 2004 - Initial release to CPAN (0.10)
 * 7th. of July 2006 - Jonas B. Nielsen takes over maintenance from Chris Winters
 * 19th. of September 2006 - Project set up at SourceForge
+* 4th. of February 2014 - Project migrated from SourceForge to GitHub
 
 # Documentation
 * User Documentation
