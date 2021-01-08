@@ -27,4 +27,4 @@ The goal of 'Workflow' is to be a complete standalone workflow system, where the
 - 19th. of September 2006 - Project set up at SourceForge
 - 4th. of February 2014 - Project migrated from SourceForge to GitHub
 
-Please see the Change log for more details involving the codebase.
+Please see the [Change log](https://raw.githubusercontent.com/jonasbn/perl-workflow/master/Changes) for more details involving the codebase.
