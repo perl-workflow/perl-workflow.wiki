@@ -13,37 +13,18 @@ More documentation will be written as a part of this site some time in the futur
 
 'Workflow' is currently maintained by a group of people, if you are interested in participating please refer to the Development section of this Wiki.
 
-# Goal of Workflow
+## Goal of Workflow
 
 The goal of 'Workflow' is to be a complete standalone workflow system, where the user can implement generic workflows using this framework. The project in it's current form are running under these project directives in order to define the scope of the project
 
-* Extensibility
-* Stability
+- Extensibility
+- Stability
 
-# Brief History of Workflow
+## Brief History of Workflow
 
-* 11th. of October 2004 - Initial release to CPAN (0.10)
-* 7th. of July 2006 - Jonas B. Nielsen takes over maintenance from Chris Winters
-* 19th. of September 2006 - Project set up at SourceForge
-* 4th. of February 2014 - Project migrated from SourceForge to GitHub
+- 11th. of October 2004 - Initial release to CPAN (0.10)
+- 7th. of July 2006 - Jonas B. Nielsen takes over maintenance from Chris Winters
+- 19th. of September 2006 - Project set up at SourceForge
+- 4th. of February 2014 - Project migrated from SourceForge to GitHub
 
-# Documentation
-* User Documentation
-* Developer Documentation
-
-# Development
-
-## Getting Involved
-
-* Contribution
-* Participation
-
-# Releases
-
-* Proces
-
-# Testing and QA
-
-* Proces
-* Test
-* Test Coverage
+Please see the Change log for more details involving the codebase.
