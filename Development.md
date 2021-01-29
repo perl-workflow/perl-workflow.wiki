@@ -1,4 +1,4 @@
-# Developing/Maintaining of the Workflow distribution
+# Developing/Maintaining the Workflow distribution
 
 This is intended as a developer handbook for developers and maintainers of the Workflow distribution.
 
