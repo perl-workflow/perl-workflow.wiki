@@ -12,6 +12,8 @@ Feedback additions, corrections and suggestions are more than welcome.
 
 ### Release Process
 
+1. Bump all versions in `lib/` using `xargs` and  `perl -pi -e`
+
 1. Close the changes (`Changes.md`) file
 
   1. Insert proper version number in Changes file
