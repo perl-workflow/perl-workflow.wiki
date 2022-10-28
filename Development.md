@@ -33,7 +33,7 @@ $ dzil test --author --release
 
 4. Create and ship the distribution file
 
-Do note that this step requires `MAINT` privilege on CPAN in order to succeed.
+Do note that this step requires `MAINT` (maintainer) or `COMAINT` (co-maintainer) permission on PAUSE (CPAN) in order to succeed.
 
 ```bash
 $ dzil release
