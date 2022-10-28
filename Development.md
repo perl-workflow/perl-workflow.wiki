@@ -12,7 +12,7 @@ Feedback additions, corrections and suggestions are more than welcome.
 
 ### Release Process
 
-1. Bump all versions in `lib/` using `xargs` and  `perl -pi -e`
+1. Bump all versions in `lib/` using `find lib -name "*.pm" |xargs perl -pi -e 's/1\.61/1\.62/'`
 
 1. Close the changes (`Changes.md`) file
 
