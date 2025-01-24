@@ -1,4 +1,4 @@
-## XML::Simple
+# XML::Simple
 
 CPAN testers reports however do demonstrate a problem with one of the
 dependencies of Workflow, namely [XML::Simple](https://metacpan.org/pod/XML::Simple)
@@ -15,6 +15,4 @@ The following diagnostic points to the problem:
 > set the Parent property. If you call the parse() method, make sure to set a
 > Source. You may want to call parse_uri, parse_string or parse_file instead.)
 
-Your L<XML::SAX> configuration is located in the file:
-
-        XML/SAX/ParserDetails.ini
+Your [XML::SAX](https://metacpan.org/pod/XML::SAX) configuration is located in the file: `XML/SAX/ParserDetails.ini`
