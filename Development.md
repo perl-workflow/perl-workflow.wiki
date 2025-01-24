@@ -16,25 +16,26 @@ Feedback additions, corrections and suggestions are more than welcome.
 
 1. Close the changes (`Changes.md`) file
 
-  1. Insert proper version number in Changes file
-  1. Insert date in Changes file
+1. Insert proper version number in Changes file
 
-2. Clean the directory and prepare the for the build
+1. Insert date in Changes file
 
-```bash
-$ dzil clean
-```
-
-3. Make sure **all** tests pass
+1. Clean the directory and prepare the for the build
 
 ```bash
-$ dzil test --author --release
+dzil clean
 ```
 
-4. Create and ship the distribution file
+1. Make sure **all** tests pass
+
+```bash
+dzil test --author --release
+```
+
+1. Create and ship the distribution file
 
 Do note that this step requires `MAINT` (maintainer) or `COMAINT` (co-maintainer) permission on PAUSE (CPAN) in order to succeed.
 
 ```bash
-$ dzil release
+dzil release
 ```
